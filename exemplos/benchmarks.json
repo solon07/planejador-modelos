@@ -1,0 +1,82 @@
+[
+  {
+    "fonte": "simulacao",
+    "metrica": "mapa",
+    "modelo": "ficticio/leve",
+    "valor": 0.96,
+    "cliente": "Claude Code",
+    "versao": "demo",
+    "esforco": "medium",
+    "em": "2026-12-14T12:00:00Z"
+  },
+  {
+    "fonte": "simulacao",
+    "metrica": "correcao",
+    "modelo": "ficticio/leve",
+    "valor": 0.62,
+    "cliente": "Claude Code",
+    "versao": "demo",
+    "esforco": "medium",
+    "em": "2026-12-14T12:00:00Z"
+  },
+  {
+    "fonte": "simulacao",
+    "metrica": "testes",
+    "modelo": "ficticio/leve",
+    "valor": 0.82,
+    "cliente": "Claude Code",
+    "versao": "demo",
+    "esforco": "medium",
+    "em": "2026-12-14T12:00:00Z"
+  },
+  {
+    "fonte": "simulacao",
+    "metrica": "revisao",
+    "modelo": "ficticio/leve",
+    "valor": 0.75,
+    "cliente": "Claude Code",
+    "versao": "demo",
+    "esforco": "medium",
+    "em": "2026-12-14T12:00:00Z"
+  },
+  {
+    "fonte": "simulacao",
+    "metrica": "mapa",
+    "modelo": "ficticio/forte",
+    "valor": 0.98,
+    "cliente": "Codex",
+    "versao": "demo",
+    "esforco": "high",
+    "em": "2026-12-14T12:00:00Z"
+  },
+  {
+    "fonte": "simulacao",
+    "metrica": "correcao",
+    "modelo": "ficticio/forte",
+    "valor": 0.89,
+    "cliente": "Codex",
+    "versao": "demo",
+    "esforco": "high",
+    "em": "2026-12-14T12:00:00Z"
+  },
+  {
+    "fonte": "simulacao",
+    "metrica": "testes",
+    "modelo": "ficticio/forte",
+    "valor": 0.94,
+    "cliente": "Codex",
+    "versao": "demo",
+    "esforco": "high",
+    "em": "2026-12-14T12:00:00Z"
+  },
+  {
+    "fonte": "simulacao",
+    "metrica": "revisao",
+    "modelo": "ficticio/forte",
+    "valor": 0.93,
+    "cliente": "Codex",
+    "versao": "demo",
+    "esforco": "high",
+    "em": "2026-12-14T12:00:00Z"
+  }
+]

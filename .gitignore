@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.estado/
+*.sqlite*
+*.json
+*.jsonl
+!exemplos/*.json
+!exemplos/*.jsonl
+*.zip
+comandos-locais/

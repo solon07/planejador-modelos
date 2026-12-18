@@ -1,0 +1,137 @@
+{
+  "recursos": {
+    "base": {
+      "conexao": "conexao-leve",
+      "conta": "conta-leve",
+      "janela": "base",
+      "unidade": "un"
+    },
+    "curta": {
+      "conexao": "conexao-forte",
+      "conta": "conta-forte",
+      "janela": "curta",
+      "unidade": "un",
+      "apos_reset": 8,
+      "periodo_min": 300
+    },
+    "semana": {
+      "conexao": "conexao-forte",
+      "conta": "conta-forte",
+      "janela": "semana",
+      "unidade": "un"
+    }
+  },
+  "rotas": [
+    {
+      "id": "leve",
+      "conta": "conta-leve",
+      "conexao": "conexao-leve",
+      "provedor": "provedor-leve",
+      "modelo": "ficticio/leve",
+      "cliente": "Claude Code",
+      "versao": "demo",
+      "esforco": "medium",
+      "comprovados": [
+        "medium"
+      ],
+      "prova": "simulação",
+      "valida_ate": "2026-12-14T18:00:00Z",
+      "sem_excedente": true,
+      "limites_completos": true,
+      "ferramentas": [
+        "shell"
+      ],
+      "recursos": [
+        "base"
+      ],
+      "custos": {
+        "mapa": {
+          "base": 1
+        },
+        "correcao": {
+          "base": 1
+        },
+        "testes": {
+          "base": 1
+        },
+        "revisao": {
+          "base": 1
+        }
+      }
+    },
+    {
+      "id": "forte",
+      "conta": "conta-forte",
+      "conexao": "conexao-forte",
+      "provedor": "provedor-forte",
+      "modelo": "ficticio/forte",
+      "cliente": "Codex",
+      "versao": "demo",
+      "esforco": "high",
+      "comprovados": [
+        "high"
+      ],
+      "prova": "simulação",
+      "valida_ate": "2026-12-14T18:00:00Z",
+      "sem_excedente": true,
+      "limites_completos": true,
+      "ferramentas": [
+        "shell"
+      ],
+      "recursos": [
+        "curta",
+        "semana"
+      ],
+      "custos": {
+        "mapa": {
+          "curta": 1,
+          "semana": 1
+        },
+        "correcao": {
+          "curta": 3,
+          "semana": 3
+        },
+        "testes": {
+          "curta": 2,
+          "semana": 2
+        },
+        "revisao": {
+          "curta": 2,
+          "semana": 2
+        }
+      }
+    }
+  ],
+  "minutos": 60,
+  "horizonte": 240,
+  "metricas": {
+    "mapa": {
+      "fonte": "simulacao",
+      "metrica": "mapa",
+      "min": 0,
+      "max": 1,
+      "direcao": "maior"
+    },
+    "correcao": {
+      "fonte": "simulacao",
+      "metrica": "correcao",
+      "min": 0,
+      "max": 1,
+      "direcao": "maior"
+    },
+    "testes": {
+      "fonte": "simulacao",
+      "metrica": "testes",
+      "min": 0,
+      "max": 1,
+      "direcao": "maior"
+    },
+    "revisao": {
+      "fonte": "simulacao",
+      "metrica": "revisao",
+      "min": 0,
+      "max": 1,
+      "direcao": "maior"
+    }
+  }
+}

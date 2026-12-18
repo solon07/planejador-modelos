@@ -1,0 +1,64 @@
+{
+  "conexoes": [
+    {
+      "id": "conexao-leve",
+      "provedor": "provedor-leve",
+      "ativa": true,
+      "impedimentos": [],
+      "sincronizado": "2026-12-14T12:00:00Z",
+      "simultaneas": null,
+      "modelos": {
+        "ficticio/leve": {
+          "esforcos": [
+            "medium"
+          ],
+          "ferramentas": true
+        }
+      },
+      "cotas": {
+        "base": {
+          "fonte": "sintetico",
+          "saldo": 8.0,
+          "unidade": "un",
+          "em": "2026-12-14T12:00:00+00:00",
+          "reset": "2026-12-14T18:00:00+00:00",
+          "validade": "2026-12-14T12:05:00+00:00"
+        }
+      }
+    },
+    {
+      "id": "conexao-forte",
+      "provedor": "provedor-forte",
+      "ativa": true,
+      "impedimentos": [],
+      "sincronizado": "2026-12-14T12:00:00Z",
+      "simultaneas": null,
+      "modelos": {
+        "ficticio/forte": {
+          "esforcos": [
+            "high"
+          ],
+          "ferramentas": true
+        }
+      },
+      "cotas": {
+        "curta": {
+          "fonte": "sintetico",
+          "saldo": 3.0,
+          "unidade": "un",
+          "em": "2026-12-14T12:00:00+00:00",
+          "reset": "2026-12-14T18:00:00+00:00",
+          "validade": "2026-12-14T12:05:00+00:00"
+        },
+        "semana": {
+          "fonte": "sintetico",
+          "saldo": 8.0,
+          "unidade": "un",
+          "em": "2026-12-14T12:00:00+00:00",
+          "reset": "2026-12-14T18:00:00+00:00",
+          "validade": "2026-12-14T12:05:00+00:00"
+        }
+      }
+    }
+  ]
+}

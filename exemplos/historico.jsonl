@@ -1,0 +1,2 @@
+{"evento":"e1","em":"2026-12-13T19:00:00Z","projeto":"demo","tipo":"correcao","rota":"forte","aceito":true,"consumo":{"curta":3,"semana":3}}
+{"evento":"e2","em":"2026-12-13T20:00:00Z","externo":true,"projeto":"paralelo","consumo":{"curta":84,"semana":84}}
